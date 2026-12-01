@@ -13,10 +13,17 @@
 <section class="panel" aria-labelledby="module-title">
 <h2 id="module-title"></h2><p id="description"></p>
 <div class="actions"><button type="button" class="secondary" id="reset">Load sample</button><button type="button" class="secondary" id="scenario"></button><button type="button" class="secondary" id="handoff"></button></div>
+<div id="candidate-controls" class="actions"></div>
 <div class="workbench">
 <form id="inputs"><div id="fields"></div><button id="submit"></button></form>
 <div id="result" aria-live="polite"></div>
 </div>
+<section id="recommendations" class="recommendations" aria-labelledby="ranking-title" hidden>
+<h3 id="ranking-title">Ranked matches</h3>
+<p>Compare feasible options by expected margin after delay cost. Estimates use synthetic history.</p>
+<div id="match-list"></div>
+<p id="approval" role="status"></p>
+</section>
 </section>
 </div>
 <footer>Sample data · Calculations run locally</footer>
